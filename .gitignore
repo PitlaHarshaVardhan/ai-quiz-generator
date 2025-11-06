@@ -1,1 +1,4 @@
 backend/venv/
+# Ignore environment files
+.env
+backend/.env
